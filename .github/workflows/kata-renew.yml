@@ -5,7 +5,7 @@ name: "kataxuqi · Kata 容器自动续期任务"
 on:
   schedule:
     # 每天执行：UTC 01:00 (北京时间 上午 09:00)
-    - cron: '0 1 * * *'
+    - cron: '0 2 * * *'
   workflow_dispatch: # 允许手动触发
 
 # 防止定时与手动触发并发导致重复续期
